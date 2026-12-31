@@ -1,0 +1,9 @@
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using System.ComponentModel.DataAnnotations;
+global using System.ComponentModel;
+global using Catalog.API.Model;
+global using Catalog.API.Infrastructure;
+global using ServiceDefaults;
+global using Microsoft.Extensions.Options;
+global using Microsoft.AspNetCore.Hosting;
